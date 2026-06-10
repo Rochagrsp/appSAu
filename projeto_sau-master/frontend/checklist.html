@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checklist de Configuração</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header>
+  <h1>Checklist de Configuração de PC</h1>
+  <p>Configuração do usuário</p>
+</header>
+
+<main class="checklist-container">
+
+  <section class="etapa">
+    <button class="etapa-titulo">🌐 Proxy</button>
+    <div class="etapa-conteudo">
+      <label><input type="checkbox"> Configurar proxy</label>
+      <p><strong>Exceções:</strong></p>
+      <pre>10.*;*.intraer;hod.serpro.gov.br</pre>
+      <label><input type="checkbox"> Testar internet</label>
+      <label><input type="checkbox"> Testar intranet</label>
+    </div>
+  </section>
+
+   <section class="etapa">
+    <button class="etapa-titulo">Mozilla versão 115</button>
+    <div class="etapa-conteudo">
+      <label><input type="checkbox"> Verificar se está instalado</label>
+      <label><input type="checkbox"> Dentro da pasta SAU em \\10.228.204.70</label>
+      <label><input type="checkbox"> Em "Firefox (Win11)" instale o "Firefox Setup 115.12.0esr"</label>
+      <label><input type="checkbox"> Configure para nunca atualizar</label>
+    </div>
+  </section>
+
+     <section class="etapa">
+    <button class="etapa-titulo">Mozilla versão Antiga  </button>
+    <div class="etapa-conteudo">
+      <label><input type="checkbox"> Verificar se está na versão certa</label>
+      <label><input type="checkbox"> Dentro da pasta SAU em \\10.228.204.70</label>
+      <label><input type="checkbox"> Em "Firefox (Win11)" instale o "Firefox Setup 48.0"</label>
+      <label><input type="checkbox"> Configure para nunca atualizar e se necessario configurar o proxy</label>
+    </div>
+  </section>
+
+  <section class="etapa">
+    <button class="etapa-titulo">☕ Java</button>
+    <div class="etapa-conteudo">
+      <label><input type="checkbox"> Configurar exceções do Java</label>
+      <label>
+       <pre>
+https://sigpes11g.sigpes.intraer
+https://siloms11g.siloms.intraer
+https://siloms11g.siloms.intraer/forms/frmservlet?config=login_unico
+http://acesso.serpro
+http://acesso.serpro.gov.br
+</pre></label>
+      <label><input type="checkbox"> Testar sistema que usa Java</label>
+    </div>
+  </section>
+
+  <section class="etapa">
+    <button class="etapa-titulo">📁 Pastas de Rede / Scanner</button>
+    <div class="etapa-conteudo">
+      <label><input type="checkbox"> Mapear pasta de rede</label>
+      <label><input type="checkbox"> Abrir a pasta \\10.228.204.70 ou \\10.228.204.72</label>
+      <label><input type="checkbox"> Verificar permissão do usuário</label>
+      <label><input type="checkbox"> Mapear scanner</label>
+
+    </div>
+  </section>
+
+  <section class="etapa">
+    <button class="etapa-titulo">🖨️ Impressora</button>
+    <div class="etapa-conteudo">
+      <label><input type="checkbox"> Instalar impressora</label>
+      <label><input type="checkbox"> Definir como padrão</label>
+      <label><input type="checkbox"> Testar impressão</label>
+    </div>
+  </section>
+
+  <section class="etapa">
+    <button class="etapa-titulo"> Token </button>
+    <div class="etapa-conteudo">
+      <label><input type="checkbox"> Abrir pasta SAU \\10.228.204.70</label>
+      <label><input type="checkbox"> Verificar qual o token do militar</label>
+      <label><input type="checkbox"> Instalar o Token</label>
+      <label><input type="checkbox"> Testar</label>
+    </div>
+  </section>
+
+  <section class="etapa">
+    <button class="etapa-titulo">✍️ Assinador Digital - Somente "Oficiais" Tenente pra cima</button>
+    <div class="etapa-conteudo">
+      <label><input type="checkbox"> Instalar Mozilla Firefox versão 115</label>
+      <label><input type="checkbox"> Configurar para nunca atualizar</label>
+      <label><input type="checkbox"> Na barra de pesquisa coloque about:config</label>
+      <label><input type="checkbox"> Pesquise por extensions.blocklist.enabled</label>
+      <label><input type="checkbox"> Altere para false</label>
+      <label><input type="checkbox"> Instale a extensão do assinador</label>
+      <label><input type="checkbox"> Testar assinatura digital</label>
+      <p><strong>Obs:</strong> Usar Mozilla versão 115.
+                  <br> 
+      <strong>Obs:</strong>O certificado do assinador esta na pasta <strong>Token:</strong> "assinador_digital_comaer-2.0.12-an+fx"</p>
+
+    </div>
+  </section>
+
+  <section class="etapa">
+    <button class="etapa-titulo">✅ Testes Finais</button>
+    <div class="etapa-conteudo">
+      <label><input type="checkbox"> Testar SIGADAER</label>
+      <label><input type="checkbox"> Testar SIAFI</label>
+      <label><input type="checkbox"> Testar SILOMS</label>
+    
+    </div>
+  </section>
+
+  <a href="index.html" class="btn">⬅ Voltar ao início</a>
+
+</main>
+
+<script src="./checklist.js"></script>
+</body>
+</html>
